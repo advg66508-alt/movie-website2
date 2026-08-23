@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MovieHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <h1>🎬 MOVIEHUB</h1>
+
+
+        <nav>
+
+            <a href="index.html">
+                หน้าแรก
+            </a>
+
+            <a href="#movies">
+                หนังใหม่
+            </a>
+
+            <a href="#movies">
+                หนังยอดนิยม
+            </a>
+
+            <a href="#categories">
+                หมวดหมู่
+            </a>
+
+        </nav>
+
+
+        <!-- SEARCH -->
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="ค้นหาหนัง..."
+            >
+
+            <button onclick="searchMovies()">
+                ค้นหา
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         TOP ADVERTISEMENT
+    ========================== -->
+
+    <div class="ad-container">
+
+        <span>ADVERTISEMENT</span>
+
+        <div class="ad-box">
+            พื้นที่โฆษณา 728 × 90
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main>
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero">
+
+            <h2>
+                ดูหนังออนไลน์
+            </h2>
+
+            <p>
+                ค้นหาและรับชมภาพยนตร์ที่คุณชื่นชอบ
+            </p>
+
+            <a
+                href="watch.html"
+                class="watch-link">
+
+                ▶ ดู Movie 1
+
+            </a>
+
+        </section>
+
+
+
+        <!-- =========================
+             HERO ADVERTISEMENT
+        ========================== -->
+
+        <div class="ad-container">
+
+            <span>ADVERTISEMENT</span>
+
+            <div class="ad-box">
+                พื้นที่โฆษณา 728 × 90
+            </div>
+
+        </div>
+
+
+
+        <!-- =========================
+             CATEGORIES
+        ========================== -->
+
+        <section
+            class="categories"
+            id="categories">
+
+            <button onclick="filterMovies('all')">
+                ทั้งหมด
+            </button>
+
+            <button onclick="filterMovies('Action')">
+                Action
+            </button>
+
+            <button onclick="filterMovies('Adventure')">
+                Adventure
+            </button>
+
+            <button onclick="filterMovies('Comedy')">
+                Comedy
+            </button>
+
+            <button onclick="filterMovies('Horror')">
+                Horror
+            </button>
+
+            <button onclick="filterMovies('Drama')">
+                Drama
+            </button>
+
+            <button onclick="filterMovies('Thriller')">
+                Thriller
+            </button>
+
+            <button onclick="filterMovies('Fantasy')">
+                Fantasy
+            </button>
+
+            <button onclick="filterMovies('Sci-Fi')">
+                Sci-Fi
+            </button>
+
+            <button onclick="filterMovies('Romance')">
+                Romance
+            </button>
+
+            <button onclick="filterMovies('Mystery')">
+                Mystery
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================
+             MOVIE TITLE
+        ========================== -->
+
+        <h2
+            class="section-title"
+            id="movies">
+
+            หนังแนะนำ
+
+        </h2>
+
+
+
+        <!-- =========================
+             MOVIE SLIDER
+        ========================== -->
+
+        <div class="movie-slider">
+
+
+            <!-- LEFT BUTTON -->
+
+            <button
+                class="slider-btn left"
+                onclick="slideMovies(-1)">
+
+                ‹
+
+            </button>
+
+
+
+            <!-- =========================
+                 MOVIES
+            ========================== -->
+
+            <section class="movies">
+
+
+                <!-- =========================
+                     MOVIE 1
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 1"
+                    data-category="Action">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie1.jpg"
+                            alt="Movie 1">
+
+
+                        <!-- BADGES -->
+
+                        <span class="badge new">
+                            NEW
+                        </span>
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+
+                        <!-- PLAY BUTTON -->
+
+                        <a
+                            href="watch.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 1
+                    </h3>
+
+                    <p>
+                        2026 • Action
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.5
+                    </div>
+
+                    <a
+                        href="watch.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 2
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 2"
+                    data-category="Adventure">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie2.jpg"
+                            alt="Movie 2">
+
+                        <span class="badge new">
+                            NEW
+                        </span>
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch2.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 2
+                    </h3>
+
+                    <p>
+                        2026 • Adventure
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.2
+                    </div>
+
+                    <a
+                        href="watch2.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 3
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 3"
+                    data-category="Comedy">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie3.jpg"
+                            alt="Movie 3">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch3.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 3
+                    </h3>
+
+                    <p>
+                        2026 • Comedy
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 7.9
+                    </div>
+
+                    <a
+                        href="watch3.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 4
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 4"
+                    data-category="Horror">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie4.jpg"
+                            alt="Movie 4">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch4.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 4
+                    </h3>
+
+                    <p>
+                        2026 • Horror
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.0
+                    </div>
+
+                    <a
+                        href="watch4.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 5
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 5"
+                    data-category="Drama">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie5.jpg"
+                            alt="Movie 5">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch5.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 5
+                    </h3>
+
+                    <p>
+                        2026 • Drama
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.7
+                    </div>
+
+                    <a
+                        href="watch5.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 6
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 6"
+                    data-category="Thriller">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie6.jpg"
+                            alt="Movie 6">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch6.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 6
+                    </h3>
+
+                    <p>
+                        2026 • Thriller
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.4
+                    </div>
+
+                    <a
+                        href="watch6.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 7
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 7"
+                    data-category="Fantasy">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie7.jpg"
+                            alt="Movie 7">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch7.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 7
+                    </h3>
+
+                    <p>
+                        2026 • Fantasy
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.1
+                    </div>
+
+                    <a
+                        href="watch7.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 8
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 8"
+                    data-category="Sci-Fi">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie8.jpg"
+                            alt="Movie 8">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch8.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 8
+                    </h3>
+
+                    <p>
+                        2026 • Sci-Fi
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 9.0
+                    </div>
+
+                    <a
+                        href="watch8.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 9
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 9"
+                    data-category="Romance">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie9.jpg"
+                            alt="Movie 9">
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch9.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 9
+                    </h3>
+
+                    <p>
+                        2026 • Romance
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 7.8
+                    </div>
+
+                    <a
+                        href="watch9.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =========================
+                     MOVIE 10
+                ========================== -->
+
+                <div
+                    class="movie-card"
+                    data-title="Movie 10"
+                    data-category="Mystery">
+
+                    <div class="poster">
+
+                        <img
+                            src="movie10.jpg"
+                            alt="Movie 10">
+
+                        <span class="badge new">
+                            NEW
+                        </span>
+
+                        <span class="badge hd">
+                            HD
+                        </span>
+
+                        <a
+                            href="watch10.html"
+                            class="poster-play">
+
+                            ▶
+
+                        </a>
+
+                    </div>
+
+
+                    <h3>
+                        Movie 10
+                    </h3>
+
+                    <p>
+                        2026 • Mystery
+                    </p>
+
+                    <div class="movie-rating">
+                        ⭐ 8.6
+                    </div>
+
+                    <a
+                        href="watch10.html"
+                        class="watch-link">
+
+                        ▶ ดูหนัง
+
+                    </a>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =========================
+                 NO RESULTS
+            ========================== -->
+
+            <div
+                id="noResults"
+                class="no-results"
+                style="display: none;">
+
+                <h2>
+                    🔍 ไม่พบภาพยนตร์
+                </h2>
+
+                <p>
+                    ลองค้นหาชื่อหนังหรือหมวดหมู่อื่น
+                </p>
+
+            </div>
+
+
+
+            <!-- RIGHT BUTTON -->
+
+            <button
+                class="slider-btn right"
+                onclick="slideMovies(1)">
+
+                ›
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- =========================
+             MIDDLE ADVERTISEMENT
+        ========================== -->
+
+        <div class="ad-container movie-ad">
+
+            <span>ADVERTISEMENT</span>
+
+            <div class="ad-box">
+                พื้นที่โฆษณา 728 × 90
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         BOTTOM ADVERTISEMENT
+    ========================== -->
+
+    <div class="ad-container bottom-ad">
+
+        <span>ADVERTISEMENT</span>
+
+        <div class="ad-box">
+            พื้นที่โฆษณา 728 × 90
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 MovieHub
+        </p>
+
+    </footer>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Movie 3 - ดูหนัง | MovieHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>
+            🎬 MOVIEHUB
+        </h1>
+
+
+        <nav>
+
+            <a href="index.html">
+                หน้าแรก
+            </a>
+
+            <a href="index.html#movies">
+                หนังใหม่
+            </a>
+
+            <a href="index.html#movies">
+                หนังยอดนิยม
+            </a>
+
+            <a href="index.html#categories">
+                หมวดหมู่
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- WATCH PAGE -->
+
+    <main class="watch-page">
+
+
+        <!-- MOVIE TITLE -->
+
+        <h1>
+            Movie 3
+        </h1>
+
+
+        <!-- MOVIE INFORMATION -->
+
+        <p class="movie-description">
+
+            ⭐ 8.0/10
+            &nbsp; • &nbsp;
+            2026
+            &nbsp; • &nbsp;
+            Comedy
+
+        </p>
+
+
+
+        <!-- VIDEO -->
+
+        <div class="video-container">
+
+            <video
+                controls
+                width="100%"
+                preload="metadata">
+
+                <source
+                    src="movie3.mp4"
+                    type="video/mp4">
+
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+
+            </video>
+
+        </div>
+
+
+
+        <!-- MOVIE DETAILS -->
+
+        <section class="movie-details">
+
+            <h2>
+                เรื่องย่อ
+            </h2>
+
+
+            <p>
+                Movie 3 เป็นภาพยนตร์แนว Comedy
+                ที่เต็มไปด้วยเรื่องราวสนุกสนาน
+                และเหตุการณ์ชวนให้หัวเราะ
+            </p>
+
+
+            <p>
+                <strong>ปีที่ฉาย:</strong>
+                2026
+            </p>
+
+
+            <p>
+                <strong>หมวดหมู่:</strong>
+                Comedy
+            </p>
+
+
+            <p>
+                <strong>คะแนน:</strong>
+                ⭐ 8.0/10
+            </p>
+
+        </section>
+
+
+
+        <!-- BACK BUTTON -->
+
+        <br>
+
+        <button
+            onclick="goBack()"
+            class="watch-link">
+
+            ← กลับ
+
+        </button>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 MovieHub
+        </p>
+
+    </footer>
+
+
+
+    <!-- BACK SCRIPT -->
+
+    <script>
+
+        function goBack() {
+
+            if (history.length > 1) {
+
+                history.back();
+
+            } else {
+
+                window.location.href = "index.html";
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
